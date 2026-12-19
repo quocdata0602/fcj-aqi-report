@@ -52,4 +52,4 @@ Số liệu ghi nhận trực tiếp từ **AWS Billing and Cost Management** t�
 ## 3. Sản phẩm thực tế & Video Demo
 
 * **Trang Web công khai (Production):** <https://d3jno4jzd8ctqc.cloudfront.net>
-* **Video Demo 12 phút:** *(Gắn link YouTube / Google Drive video demo End-to-End tại đây)*
+* **Video Demo End-to-End:** <https://youtu.be/l-N-rnUIaPk>
