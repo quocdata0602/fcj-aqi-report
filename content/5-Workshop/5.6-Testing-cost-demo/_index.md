@@ -22,14 +22,14 @@ Verified against official AWS pricing in **Asia Pacific (Sydney) (ap-southeast-2
 | **Amazon S3 (Standard)** | ~1 GB storage + ~10,000 PUT/GET | $0.025/GB; PUT $0.0055/1k; GET $0.00044/1k | $0.03 – $0.08 |
 | **AWS Lambda (4 functions)** | ~10,000 invocations (~6,000 GB-s) | Always Free: 1M requests + 400,000 GB-s/mo | $0.00 |
 | **EventBridge Scheduler** | 750 triggers (720 hourly + 30 daily) | Always Free: 14M invocations/mo | $0.00 |
-| **Amazon SQS (Main + DLQ)** | ~15,000 requests | Always Free: 1M requests/mo | $0.00 |
+| **Amazon SQS (Main + DLQ)** | ~150,000 – 250,000 requests (incl. Lambda polling) | Always Free: 1M requests/mo | $0.00 |
 | **SSM Parameter Store & SNS** | 1 Standard parameter + < 50 emails | Always Free: Standard params + 1,000 emails/mo | $0.00 |
 | **Amazon DynamoDB (On-Demand)** | < 10 MB, ~10,000 reads + 5,000 writes | 25 GB Always Free; $0.71/1M WRU, $0.1425/1M RRU | < $0.01 |
 | **Amazon API Gateway (REST)** | ~5,000 requests (no cache) | 1M/mo free first 12 months, else $3.50/1M | $0.00 – $0.02 |
 | **Amazon CloudFront (OAC)** | < 5 GB transfer + < 50,000 HTTPS | Always Free: 1 TB + 10M requests/mo | $0.00 |
-| **Amazon Athena** | ~200 queries (~2–4 GB scanned) | $5.00/TB scanned (DDL statements free) | $0.01 – $0.02 |
+| **Amazon Athena** | ~200 queries (~2–4 GB billed) | $5.00/TB scanned (10 MB min/query; DDL free) | $0.01 – $0.02 |
 | **CloudWatch & AWS Budgets** | 1 dashboard, 1 alarm, 7-day logs, 2 budgets | Always Free: 3 dashboards, 10 alarms, 5 GB logs | $0.00 |
-| **Core Infrastructure Subtotal (11 services)** | **Full pipeline, API, Web, Athena & monitoring** | | **~$0.05 – $0.13** |
+| **Core Infrastructure Subtotal (12 services)** | **Full pipeline, API, Web, Athena & monitoring** | | **~$0.05 – $0.13** |
 | **Amazon QuickSight / AWS Quick** | 1 Author + 10 GB SPICE (or Author Pro) | $24.00/mo (Author) / $40.00/mo (Author Pro) | $24.00 – $40.00 |
 | **TOTAL SYSTEM ESTIMATE** | | | **~$24.05 – $40.13** |
 
