@@ -1,33 +1,19 @@
 ---
 title: "Workshop"
-date: 2024-01-01
+date: 2026-12-16
 weight: 5
 chapter: false
 pre: " <b> 5. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
+Bài Workshop này hướng dẫn chi tiết từng bước triển khai và vận hành hệ thống **Serverless Urban Air Quality (AQI) & Weather Data Lakehouse** tại vùng **Asia Pacific (Sydney) — ap-southeast-2** cho 5 đô thị lớn tại Việt Nam (Hà Nội, TP. Hồ Chí Minh, Đà Nẵng, Hải Phòng và Cần Thơ).
 
+### Nội dung Workshop
 
-# Đảm bảo truy cập Hybrid an toàn đến S3 bằng cách sử dụng VPC endpoint
-
-#### Tổng quan
-
-**AWS PrivateLink** cung cấp kết nối riêng tư đến các dịch vụ aws từ VPCs hoặc trung tâm dữ liệu (on-premise) mà không làm lộ lưu lượng truy cập ra ngoài public internet.
-
-Trong bài lab này, chúng ta sẽ học cách tạo, cấu hình, và kiểm tra VPC endpoints để cho phép workload của bạn tiếp cận các dịch vụ AWS mà không cần đi qua Internet công cộng.
-
-Chúng ta sẽ tạo hai loại endpoints để truy cập đến Amazon S3: gateway vpc endpoint và interface vpc endpoint. Hai loại vpc endpoints này mang đến nhiều lợi ích tùy thuộc vào việc bạn truy cập đến S3 từ môi trường cloud hay từ trung tâm dữ liệu (on-premise).
-+ **Gateway** - Tạo gateway endpoint để gửi lưu lượng đến Amazon S3 hoặc DynamoDB using private IP addresses. Bạn điều hướng lưu lượng từ VPC của bạn đến gateway endpoint bằng các bảng định tuyến (route tables)
-+ **Interface** - Tạo interface endpoint để gửi lưu lượng đến các dịch vụ điểm cuối (endpoints) sử dụng Network Load Balancer để phân phối lưu lượng. Lưu lượng dành cho dịch vụ điểm cuối được resolved bằng DNS.
-
-#### Nội dung
-
-1. [Tổng quan về workshop](5.1-Workshop-overview/)
-2. [Chuẩn bị](5.2-Prerequiste/)
-3. [Truy cập đến S3 từ VPC](5.3-S3-vpc/)
-4. [Truy cập đến S3 từ TTDL On-premises](5.4-S3-onprem/)
-5. [VPC Endpoint Policies (làm thêm)](5.5-Policy/)
-6. [Dọn dẹp tài nguyên](5.6-Cleanup/)
+1. [Chuẩn bị (Preparation)](5.1-preparation/) — Thiết lập tài khoản AWS, phân quyền IAM và các yêu cầu chuẩn bị.
+2. [Thu thập dữ liệu & Nạp lịch sử (Ingestion)](5.2-ingestion/) — Nạp dữ liệu lịch sử OpenAQ/Open-Meteo, EventBridge hằng giờ + Ingestion Lambda, SQS/DLQ và kiểm chứng trên AWS Console.
+3. [Xử lý và kiểm tra chất lượng dữ liệu](5.3-etl-data-quality/) — Worker Lambda kiểm định dữ liệu, cảnh báo SNS, ghi Snappy Parquet tầng Silver và Lambda urban-aqi-gold hằng ngày.
+4. [Public API, Giao diện Web & Thiết lập QuickSight](5.4-api-web/) — DynamoDB aqi_city, Query Lambda, REST API Gateway, Web tĩnh CloudFront OAC và thiết lập QuickSight đa tài khoản.
+5. [Gold Star Schema, QuickSight BI & CloudWatch](5.5-analytics-ops/) — Amazon Athena Partition Projection, dựng vật lý Gold Star Schema (5 Dim + 3 Fact), QuickSight Dashboard 2 trang và giám sát CloudWatch.
+6. [Kiểm thử, Ước tính chi phí & Demo](5.6-testing-cost-demo/) — Kiểm thử End-to-End, ước tính chi phí tại Sydney (calculator.aws), link Web thực tế và video demo.
+7. [Dọn dẹp tài nguyên (Clean up)](5.7-cleanup/) — Thứ tự xóa tài nguyên an toàn sau khi hoàn tất chấm điểm (đặc biệt hủy đăng ký QuickSight).

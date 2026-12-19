@@ -1,57 +1,29 @@
 ---
 title: "Week 11 Worklog"
-date: 2024-01-01
-weight: 2
+date: 2026-12-16
+weight: 11
 chapter: false
 pre: " <b> 1.11. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
-
 
 ### Week 11 Objectives:
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+* Standardize the `04-analytics-ops/` folder, perform a security audit (mask AWS Account ID, remove draft files), and push clean code to `feat/04-analytics-ops`.
+* Polish the 2-sheet QuickSight Dashboard UI, finalize the draw.io architecture diagram, cross-check the latest AWS pricing docs in `ap-southeast-2` for cost control, and enter estimates into `calculator.aws`.
+* Run 4-stage integration testing with the team and begin drafting the internship report (12-week Worklog, Part 4 Workshop docs) — before recording the demo video.
 
 ### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
 
+| Day | Task | Start Date | Completion Date | Reference Material |
+| --- | --- | --- | --- | --- |
+| 2 | - Clean up `feat/04-analytics-ops`: organize SQL scripts in order `01_create_tables.sql` → `02_build_gold_star_schema.sql` → `03_analytics_queries.sql`, add `README.md`, `quicksight/datasets.sql`, `quicksight/DASHBOARD_SPEC.md`.<br>- Security scan 8 files (zero leaked credentials/emails), mask Account ID as `<AWS_ACCOUNT_ID>`, and push to GitHub. | 14/12/2026 | 14/12/2026 | <https://docs.aws.amazon.com/general/latest/gr/aws-sec-cred-types.html> |
+| 3 | - Polish QuickSight Dashboard visuals: arrange filter bar in a single horizontal row, apply Top 10 stations on Sheet 1, round to 1 decimal place, synchronize 5-tier US EPA colors, and apply conditional formatting to the Scorecard on Sheet 2.<br>- Capture full AWS Console screenshots of Athena, S3 `gold/star_schema/`, 2 QuickSight sheets, CloudWatch, and AWS Budgets as evidence. | 15/12/2026 | 15/12/2026 | <https://docs.aws.amazon.com/quicksight/latest/user/working-with-visuals.html> |
+| 4 | - Re-read the latest official AWS pricing documentation for `ap-southeast-2` (including DynamoDB On-Demand after the 50% price reduction and QuickSight/AWS Quick billing mechanics even during trial) to ensure zero cost overruns, then input figures into `calculator.aws` and export the estimate and share link.<br>- Finalize the draw.io architecture diagram using the latest AWS icon pack and export `.xml` + `.png`. | 16/12/2026 | 16/12/2026 | <https://calculator.aws/> |
+| 5 | - Run end-to-end 4-stage integration testing with Hai, Bao, and Hoang (Ingestion → S3 Parquet & DynamoDB → SQS/SNS Data Quality Gate → CloudFront Web → Athena, QuickSight & CloudWatch) and prepare to merge `feat/01..04` into `dev`. | 17/12/2026 | 17/12/2026 | <https://docs.aws.amazon.com/wellarchitected/latest/analytics-lens/> |
+| 6 | - Begin writing the internship report following the FCAJ template: draft detailed 12-week Daily Worklog (bilingual VI/EN and `.docx`), edit Part 4 Workshop documentation, and outline the demo recording script for next week.<br>- Continue Data Security, Governance, and Labs in the Data Engineering on AWS Learning Plan. | 18/12/2026 | 18/12/2026 | <https://hcm-rules.awsfcaj.com/> |
 
 ### Week 11 Achievements:
 
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+* Finalized and pushed clean `04-analytics-ops/` source code with masked Account ID to GitHub with zero merge conflicts.
+* Completed QuickSight Dashboard polish, draw.io architecture diagram, Sydney cost estimate on `calculator.aws`, and 4-stage integration testing.
+* Completed the structure and main draft of the internship report (12-week Worklog and Part 4 Workshop documentation), ready for finalization, demo recording, and submission in the final week.

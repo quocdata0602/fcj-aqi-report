@@ -1,125 +1,54 @@
 ---
 title: "Event 2"
-date: 2024-01-01
-weight: 1
+date: 2026-10-31
+weight: 2
 chapter: false
 pre: " <b> 4.2. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
+# Bài thu hoạch: “AWS First Cloud AI Journey — Community Day”
 
-# Bài thu hoạch “GenAI-powered App-DB Modernization workshop”
+* **Thời gian:** 09:00 – 12:00, Thứ Bảy ngày 31/10/2026
+* **Địa điểm:** Tầng 26, Bitexco Financial Tower, số 02 đường Hải Triều, phường Sài Gòn, TP. Hồ Chí Minh
+* **Vai trò:** Người tham dự
 
-### Mục Đích Của Sự Kiện
+### Mục đích của sự kiện
 
-- Chia sẻ best practices trong thiết kế ứng dụng hiện đại
-- Giới thiệu phương pháp DDD và event-driven architecture
-- Hướng dẫn lựa chọn compute services phù hợp
-- Giới thiệu công cụ AI hỗ trợ development lifecycle
+* Chia sẻ kiến thức thực tế về AWS (Serverless, hệ thống bất đồng bộ, quy trình phần mềm), mã nguồn mở và kinh nghiệm thực tập 3 tháng.
+* Kết nối cộng đồng thực tập sinh FCAJ với các anh chị kỹ sư đang đi làm.
 
-### Danh Sách Diễn Giả
+### Danh sách diễn giả
 
-- **Jignesh Shah** - Director, Open Source Databases
-- **Erica Liu** - Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** - Assc. Specialist SA, Serverless Amazon Web Services
+* **Thinh Nguyen** – STYL Solutions
+* **Henry Duc Bui** – CloudThinker
+* **Hung Tran** – NAB
+* **Dao Luong** – FCAJ
+* **Khang Duong** – FCAJ
+* **Tuan Tran** – FCAJ
 
-### Nội Dung Nổi Bật
+### Nội dung nổi bật
 
-#### Đưa ra các ảnh hưởng tiêu cực của kiến trúc ứng dụng cũ
+* **Lessons Learned from Building Software Factories & Education (09:00 – 09:55):** Bài học thực tế khi xây dựng quy trình phát triển phần mềm ở quy mô lớn và những kỹ năng sinh viên cần chuẩn bị trước khi vào doanh nghiệp.
+* **AWS Lambda Web Functions: Rethinking Serverless Web Architecture (10:00 – 10:25):** Hỗ trợ HTTP gốc, xử lý đa luồng, Active CPU Billing tối ưu chi phí và so sánh hiệu năng với Docker trên EC2/ECS.
+* **Amazon SQS: Building Asynchronous Systems (10:30 – 11:00):** Lý do cần xử lý bất đồng bộ, cách dùng Amazon SQS để tách rời các dịch vụ (decoupling) và mở rộng hệ thống.
+* **My 3-Month AWS Internship Journey & Open Source Contributing (11:00 – 12:00):** Kinh nghiệm thực tập 3 tháng làm dự án thật trên AWS và cách bắt đầu đóng góp mã nguồn mở đều đặn.
 
-- Thời gian release sản phẩm lâu → Mất doanh thu/bỏ lỡ cơ hội
-- Hoạt động kém hiệu quả → Mất năng suất, tốn kém chi phí
-- Không tuân thủ các quy định về bảo mật → Mất an ninh, uy tín
+### Những gì học được
 
-#### Chuyển đổi sang kiến trúc ứng dụng mới - Microservice Architecture
+* Biết thêm cách kết hợp AWS Lambda và Amazon SQS để xây dựng luồng xử lý bất đồng bộ tách rời.
+* Học được cách sắp xếp nhịp học và làm dự án trong 3 tháng thực tập từ chia sẻ của chị Khang Duong đi trước, cũng như các lưu ý quan trọng khi làm dự án như đọc tài liệu kỹ và sử dụng dịch vụ hợp lý để tránh phát sinh chi phí ngoài mong muốn.
 
-Chuyển đổi thành hệ thống modular – từng chức năng là một **dịch vụ độc lập** giao tiếp với nhau qua **sự kiện** với 3 trụ cột cốt lõi:
+### Ứng dụng vào công việc
 
-- **Queue Management**: Xử lý tác vụ bất đồng bộ
-- **Caching Strategy:** Tối ưu performance
-- **Message Handling:** Giao tiếp linh hoạt giữa services
+* Từ phần chia sẻ về AWS Lambda kết hợp Amazon SQS, em hiểu rõ hơn cách tách rời các bước xử lý bất đồng bộ trong dự án nhóm và biết cách theo dõi lưu lượng hàng đợi, cảnh báo DLQ trên CloudWatch Dashboard.
+* Áp dụng trực tiếp kinh nghiệm thực tập 3 tháng của chị Khang Duong vào quá trình làm dự án: đọc kỹ tài liệu chính thức của AWS trước khi triển khai dịch vụ và kiểm tra chi phí thường xuyên để tránh phát sinh ngoài mong muốn.
 
-#### Domain-Driven Design (DDD)
+### Trải nghiệm tại sự kiện
 
-- **Phương pháp 4 bước**: Xác định domain events → sắp xếp timeline → identify actors → xác định bounded contexts
-- **Case study bookstore**: Minh họa cách áp dụng DDD thực tế
-- **Context mapping**: 7 patterns tích hợp bounded contexts
+Em đi tham dự chủ yếu để lắng nghe và biết thêm nhiều cái mới và em cảm thấy thật may mắn khi đã được có mặt ở sự kiện này. Cái mà em thấy em thu hoạch được nhiều nhất chính là bài chia sẻ về kinh nghiệm thực tập 3 tháng tại AWS của chị Khang Duong. Mặc dù đã có các tài liệu hướng dẫn về hành trình thực tập nhưng những chia sẻ của chị đã giúp em có những kinh nghiệm quyết định nhanh chóng hơn trong hành trình thực tập này.
 
-#### Event-Driven Architecture
+### Một số hình ảnh tại sự kiện
 
-- **3 patterns tích hợp**: Publish/Subscribe, Point-to-point, Streaming
-- **Lợi ích**: Loose coupling, scalability, resilience
-- **So sánh sync vs async**: Hiểu rõ trade-offs (sự đánh đổi)
+![Event 2 - FCAJ Community Day (1)](/images/4-EventParticipated/4.2-Event2/event2.jpg)
 
-#### Compute Evolution
-
-- **Shared Responsibility Model**: Từ EC2 → ECS → Fargate → Lambda
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value
-- **Functions vs Containers**: Criteria lựa chọn phù hợp
-
-#### Amazon Q Developer
-
-- **SDLC automation**: Từ planning đến maintenance
-- **Code transformation**: Java upgrade, .NET modernization
-- **AWS Transform agents**: VMware, Mainframe, .NET migration
-
-### Những Gì Học Được
-
-#### Tư Duy Thiết Kế
-
-- **Business-first approach**: Luôn bắt đầu từ business domain, không phải technology
-- **Ubiquitous language**: Importance của common vocabulary giữa business và tech teams
-- **Bounded contexts**: Cách identify và manage complexity trong large systems
-
-#### Kiến Trúc Kỹ Thuật
-
-- **Event storming technique**: Phương pháp thực tế để mô hình hóa quy trình kinh doanh
-- Sử dụng **Event-driven communication** thay vì synchronous calls
-- **Integration patterns**: Hiểu khi nào dùng sync, async, pub/sub, streaming
-- **Compute spectrum**: Criteria chọn từ VM → containers → serverless
-
-#### Chiến Lược Hiện Đại Hóa
-
-- **Phased approach**: Không rush, phải có roadmap rõ ràng
-- **7Rs framework**: Nhiều con đường khác nhau tùy thuộc vào đặc điểm của mỗi ứng dụng
-- **ROI measurement**: Cost reduction + business agility
-
-### Ứng Dụng Vào Công Việc
-
-- **Áp dụng DDD** cho project hiện tại: Event storming sessions với business team
-- **Refactor microservices**: Sử dụng bounded contexts để identify service boundaries
-- **Implement event-driven patterns**: Thay thế một số sync calls bằng async messaging
-- **Serverless adoption**: Pilot AWS Lambda cho một số use cases phù hợp
-- **Try Amazon Q Developer**: Integrate vào development workflow để boost productivity
-
-### Trải nghiệm trong event
-
-Tham gia workshop **“GenAI-powered App-DB Modernization”** là một trải nghiệm rất bổ ích, giúp tôi có cái nhìn toàn diện về cách hiện đại hóa ứng dụng và cơ sở dữ liệu bằng các phương pháp và công cụ hiện đại. Một số trải nghiệm nổi bật:
-
-#### Học hỏi từ các diễn giả có chuyên môn cao
-- Các diễn giả đến từ AWS và các tổ chức công nghệ lớn đã chia sẻ **best practices** trong thiết kế ứng dụng hiện đại.
-- Qua các case study thực tế, tôi hiểu rõ hơn cách áp dụng **Domain-Driven Design (DDD)** và **Event-Driven Architecture** vào các project lớn.
-
-#### Trải nghiệm kỹ thuật thực tế
-- Tham gia các phiên trình bày về **event storming** giúp tôi hình dung cách **mô hình hóa quy trình kinh doanh** thành các domain events.
-- Học cách **phân tách microservices** và xác định **bounded contexts** để quản lý sự phức tạp của hệ thống lớn.
-- Hiểu rõ trade-offs giữa **synchronous và asynchronous communication** cũng như các pattern tích hợp như **pub/sub, point-to-point, streaming**.
-
-#### Ứng dụng công cụ hiện đại
-- Trực tiếp tìm hiểu về **Amazon Q Developer**, công cụ AI hỗ trợ SDLC từ lập kế hoạch đến maintenance.
-- Học cách **tự động hóa code transformation** và pilot serverless với **AWS Lambda**, từ đó nâng cao năng suất phát triển.
-
-#### Kết nối và trao đổi
-- Workshop tạo cơ hội trao đổi trực tiếp với các chuyên gia, đồng nghiệp và team business, giúp **nâng cao ngôn ngữ chung (ubiquitous language)** giữa business và tech.
-- Qua các ví dụ thực tế, tôi nhận ra tầm quan trọng của **business-first approach**, luôn bắt đầu từ nhu cầu kinh doanh thay vì chỉ tập trung vào công nghệ.
-
-#### Bài học rút ra
-- Việc áp dụng DDD và event-driven patterns giúp giảm **coupling**, tăng **scalability** và **resilience** cho hệ thống.
-- Chiến lược hiện đại hóa cần **phased approach** và đo lường **ROI**, không nên vội vàng chuyển đổi toàn bộ hệ thống.
-- Các công cụ AI như Amazon Q Developer có thể **boost productivity** nếu được tích hợp vào workflow phát triển hiện tại.
-
-#### Một số hình ảnh khi tham gia sự kiện
-* Thêm các hình ảnh của các bạn tại đây
-> Tổng thể, sự kiện không chỉ cung cấp kiến thức kỹ thuật mà còn giúp tôi thay đổi cách tư duy về thiết kế ứng dụng, hiện đại hóa hệ thống và phối hợp hiệu quả hơn giữa các team.
+![Event 2 - FCAJ Community Day (2)](/images/4-EventParticipated/4.2-Event2/event2-2.jpg)

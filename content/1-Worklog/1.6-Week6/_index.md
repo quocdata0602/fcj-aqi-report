@@ -1,57 +1,29 @@
 ---
 title: "Week 6 Worklog"
-date: 2024-01-01
-weight: 1
+date: 2026-11-13
+weight: 6
 chapter: false
 pre: " <b> 1.6. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
-
 
 ### Week 6 Objectives:
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+* Understand fully managed relational database architecture on Amazon RDS (Multi-AZ, Read Replicas, Automated Backups).
+* Practice deploying RDS inside a Private Subnet and connecting securely from EC2 via Security Groups.
+* Complete the final modules of AWS Cloud Practitioner Essentials.
 
 ### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
 
+| Day | Task | Start Date | Completion Date | Reference Material |
+| --- | --- | --- | --- | --- |
+| 2 | - Study theory for "Database Essentials with Amazon RDS":<br>&emsp;+ Compare self-hosting a database on EC2 vs. using managed RDS.<br>&emsp;+ Distinguish Multi-AZ (high availability, failover) from Read Replica (read scaling). | 09/11/2026 | 09/11/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 3 | - Prepare networking and launch an RDS Instance:<br>&emsp;+ Create a DB Subnet Group spanning Private Subnets across 2 Availability Zones.<br>&emsp;+ Launch a Free Tier MySQL/PostgreSQL database (`db.t3.micro`/`db.t4g.micro`) with Public Access disabled. | 10/11/2026 | 10/11/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 4 | - Practice secure connection and SQL operations:<br>&emsp;+ Configure the RDS Security Group to open port 3306/5432 only for the EC2 Security Group.<br>&emsp;+ Connect from EC2 to the RDS endpoint, create a sample table, insert, and query verification data. | 11/11/2026 | 11/11/2026 | <https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/> |
+| 5 | - Practice backup and recovery on RDS:<br>&emsp;+ Inspect Automated Backups, create a manual DB Snapshot, and learn about Point-in-Time Recovery (PITR).<br>&emsp;+ Delete the practice RDS Instance and Snapshot after finishing the lab to avoid charges. | 12/11/2026 | 12/11/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 6 | - Study AWS Cloud Practitioner Essentials (Modules 9–10):<br>&emsp;+ Migration & Innovation (CAF, 6 Rs) and the 6 pillars of the AWS Well-Architected Framework. | 13/11/2026 | 13/11/2026 | <https://skillbuilder.aws/learn> |
 
 ### Week 6 Achievements:
 
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+* Successfully deployed Amazon RDS in a Private Subnet and established secure internal connectivity from EC2 without Public Access.
+* Clearly distinguished use cases for Multi-AZ, Read Replicas, and automated backup mechanisms on RDS.
+* Grasped the 6 pillars of the AWS Well-Architected Framework to apply to the team project design.

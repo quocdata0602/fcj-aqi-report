@@ -1,126 +1,54 @@
 ---
 title: "Event 2"
-date: 2024-01-01
-weight: 1
+date: 2026-10-31
+weight: 2
 chapter: false
 pre: " <b> 4.2. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy it verbatim** into your report, including this warning.
-{{% /notice %}}
+# Summary Report: “AWS First Cloud AI Journey — Community Day”
 
-# Summary Report: “GenAI-powered App-DB Modernization workshop”
+* **Date & Time:** 09:00 – 12:00, Saturday, Oct 31, 2026
+* **Location:** 26th Floor, Bitexco Financial Tower, 02 Hai Trieu Street, Saigon Ward, Ho Chi Minh City
+* **Role:** Attendee
 
 ### Event Objectives
 
-- Share best practices in modern application design
-- Introduce Domain-Driven Design (DDD) and event-driven architecture
-- Provide guidance on selecting the right compute services
-- Present AI tools to support the development lifecycle
+* Share practical knowledge about AWS (Serverless, asynchronous systems, software processes), open source, and the 3-month internship experience.
+* Connect the FCAJ intern community with practicing engineers.
 
 ### Speakers
 
-- **Jignesh Shah** – Director, Open Source Databases
-- **Erica Liu** – Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** – Assc. Specialist SA, Serverless Amazon Web Services
+* **Thinh Nguyen** – STYL Solutions
+* **Henry Duc Bui** – CloudThinker
+* **Hung Tran** – NAB
+* **Dao Luong** – FCAJ
+* **Khang Duong** – FCAJ
+* **Tuan Tran** – FCAJ
 
 ### Key Highlights
 
-#### Identifying the drawbacks of legacy application architecture
-
-- Long product release cycles → Lost revenue/missed opportunities  
-- Inefficient operations → Reduced productivity, higher costs  
-- Non-compliance with security regulations → Security breaches, loss of reputation  
-
-#### Transitioning to modern application architecture – Microservices
-
-Migrating to a modular system — each function is an **independent service** communicating via **events**, built on three core pillars:
-
-- **Queue Management**: Handle asynchronous tasks  
-- **Caching Strategy**: Optimize performance  
-- **Message Handling**: Flexible inter-service communication  
-
-#### Domain-Driven Design (DDD)
-
-- **Four-step method**: Identify domain events → arrange timeline → identify actors → define bounded contexts  
-- **Bookstore case study**: Demonstrates real-world DDD application  
-- **Context mapping**: 7 patterns for integrating bounded contexts  
-
-#### Event-Driven Architecture
-
-- **3 integration patterns**: Publish/Subscribe, Point-to-point, Streaming  
-- **Benefits**: Loose coupling, scalability, resilience  
-- **Sync vs async comparison**: Understanding the trade-offs  
-
-#### Compute Evolution
-
-- **Shared Responsibility Model**: EC2 → ECS → Fargate → Lambda  
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value  
-- **Functions vs Containers**: Criteria for appropriate choice  
-
-#### Amazon Q Developer
-
-- **SDLC automation**: From planning to maintenance  
-- **Code transformation**: Java upgrade, .NET modernization  
-- **AWS Transform agents**: VMware, Mainframe, .NET migration  
+* **Lessons Learned from Building Software Factories & Education (09:00 – 09:55):** Practical lessons from building large-scale software development pipelines and skills students should prepare before entering the industry.
+* **AWS Lambda Web Functions: Rethinking Serverless Web Architecture (10:00 – 10:25):** Native HTTP support, multi-threading, Active CPU Billing for cost optimization, and performance comparisons against Docker on EC2/ECS.
+* **Amazon SQS: Building Asynchronous Systems (10:30 – 11:00):** Why asynchronous processing matters, using Amazon SQS to decouple services, and scaling systems.
+* **My 3-Month AWS Internship Journey & Open Source Contributing (11:00 – 12:00):** 3-month internship experience building a real AWS project and how to start contributing consistently to open source.
 
 ### Key Takeaways
 
-#### Design Mindset
-
-- **Business-first approach**: Always start from the business domain, not the technology  
-- **Ubiquitous language**: Importance of a shared vocabulary between business and tech teams  
-- **Bounded contexts**: Identifying and managing complexity in large systems  
-
-#### Technical Architecture
-
-- **Event storming technique**: Practical method for modeling business processes  
-- Use **event-driven communication** instead of synchronous calls  
-- **Integration patterns**: When to use sync, async, pub/sub, streaming  
-- **Compute spectrum**: Criteria for choosing between VM, containers, and serverless  
-
-#### Modernization Strategy
-
-- **Phased approach**: No rushing — follow a clear roadmap  
-- **7Rs framework**: Multiple modernization paths depending on the application  
-- **ROI measurement**: Cost reduction + business agility  
+* Learned how to combine AWS Lambda and Amazon SQS to build decoupled asynchronous processing pipelines.
+* Learned how to pace learning and project execution across a 3-month internship from Khang Duong's sharing, including reading AWS documentation carefully and choosing services wisely to avoid unexpected costs.
 
 ### Applying to Work
 
-- **Apply DDD** to current projects: Event storming sessions with business teams  
-- **Refactor microservices**: Use bounded contexts to define service boundaries  
-- **Implement event-driven patterns**: Replace some sync calls with async messaging  
-- **Adopt serverless**: Pilot AWS Lambda for suitable use cases  
-- **Try Amazon Q Developer**: Integrate into the dev workflow to boost productivity  
+* From the AWS Lambda and Amazon SQS sessions, I gained a clearer understanding of decoupling asynchronous steps in our team project and how to monitor queue traffic and DLQ alarms on our CloudWatch Dashboard.
+* Applied Khang Duong's 3-month internship advice directly to our project workflow: always read official AWS documentation carefully before provisioning services and check spending regularly to avoid unexpected bills.
 
 ### Event Experience
 
-Attending the **“GenAI-powered App-DB Modernization”** workshop was extremely valuable, giving me a comprehensive view of modernizing applications and databases using advanced methods and tools. Key experiences included:
+I attended mainly to listen and learn new things, and I felt very fortunate to be present at this event. My biggest takeaway was Khang Duong's sharing about her 3-month AWS internship journey. Even though we already had written guidelines for the internship, her practical advice helped me make faster and better decisions throughout my own internship.
 
-#### Learning from highly skilled speakers
-- Experts from AWS and major tech organizations shared **best practices** in modern application design.  
-- Through real-world case studies, I gained a deeper understanding of applying **DDD** and **Event-Driven Architecture** to large projects.  
+### Event Photos
 
-#### Hands-on technical exposure
-- Participating in **event storming** sessions helped me visualize how to **model business processes** into domain events.  
-- Learned how to **split microservices** and define **bounded contexts** to manage large-system complexity.  
-- Understood trade-offs between **synchronous and asynchronous communication** and integration patterns like **pub/sub, point-to-point, streaming**.  
+![Event 2 - FCAJ Community Day (1)](/images/4-EventParticipated/4.2-Event2/event2.jpg)
 
-#### Leveraging modern tools
-- Explored **Amazon Q Developer**, an AI tool for SDLC support from planning to maintenance.  
-- Learned to **automate code transformation** and pilot serverless with **AWS Lambda** to improve productivity.  
-
-#### Networking and discussions
-- The workshop offered opportunities to exchange ideas with experts, peers, and business teams, enhancing the **ubiquitous language** between business and tech.  
-- Real-world examples reinforced the importance of the **business-first approach** rather than focusing solely on technology.  
-
-#### Lessons learned
-- Applying DDD and event-driven patterns reduces **coupling** while improving **scalability** and **resilience**.  
-- Modernization requires a **phased approach** with **ROI measurement**; rushing the process can be risky.  
-- AI tools like Amazon Q Developer can significantly **boost productivity** when integrated into the current workflow.  
-
-#### Some event photos
-*Add your event photos here*  
-
-> Overall, the event not only provided technical knowledge but also helped me reshape my thinking about application design, system modernization, and cross-team collaboration.
+![Event 2 - FCAJ Community Day (2)](/images/4-EventParticipated/4.2-Event2/event2-2.jpg)

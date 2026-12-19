@@ -1,57 +1,29 @@
 ---
 title: "Week 4 Worklog"
-date: 2024-01-01
-weight: 1
+date: 2026-10-30
+weight: 4
 chapter: false
 pre: " <b> 1.4. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
-
 
 ### Week 4 Objectives:
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+* Master launching, connecting to, and managing the lifecycle of virtual machines on Amazon Elastic Compute Cloud (EC2).
+* Learn how to attach an IAM Role (Instance Profile) directly to EC2 instead of hardcoding Access Keys on the server.
+* Continue AWS Cloud Practitioner Essentials covering the Shared Responsibility Model and security.
 
 ### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
 
+| Day | Task | Start Date | Completion Date | Reference Material |
+| --- | --- | --- | --- | --- |
+| 2 | - Study "Compute Essentials with Amazon EC2":<br>&emsp;+ Learn about AMIs, Instance Type families, Key Pairs, User Data, and purchasing options (On-Demand, Spot, Savings Plans). | 26/10/2026 | 26/10/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 3 | - Practice launching an EC2 Instance in the custom VPC:<br>&emsp;+ Launch an Amazon Linux instance in a Public Subnet with a Security Group allowing SSH from personal IP.<br>&emsp;+ Connect via SSH and EC2 Instance Connect, and install a basic web service. | 27/10/2026 | 27/10/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 4 | - Practice attached storage and EC2 state management:<br>&emsp;+ Create and attach an additional Amazon EBS volume, and create a backup Snapshot.<br>&emsp;+ Distinguish IP address changes and billing differences between Stop and Terminate. | 28/10/2026 | 28/10/2026 | <https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/> |
+| 5 | - Study and practice "Instance Profiling with IAM Roles for EC2":<br>&emsp;+ Create an IAM Role granting S3 read-only access and attach it to an EC2 Instance via Instance Profile.<br>&emsp;+ Run AWS CLI on EC2 to list S3 buckets without running `aws configure` to store static keys; verify temporary tokens via Instance Metadata Service (IMDSv2). | 29/10/2026 | 29/10/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 6 | - Study AWS Cloud Practitioner Essentials (Module 6):<br>&emsp;+ Shared Responsibility Model, AWS WAF, Shield, KMS, CloudTrail.<br>- Terminate practice EC2 instances and delete unused EBS Snapshots. | 30/10/2026 | 30/10/2026 | <https://skillbuilder.aws/learn> |
 
 ### Week 4 Achievements:
 
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+* Proficiently launched, SSH-connected to, attached EBS volumes to, and managed the lifecycle of EC2 instances.
+* Applied IAM Roles (Instance Profiles) for EC2 to securely call other AWS services without hardcoding Access Keys or Secret Keys.
+* Clearly understood the security boundary between AWS and the customer in the Shared Responsibility Model.

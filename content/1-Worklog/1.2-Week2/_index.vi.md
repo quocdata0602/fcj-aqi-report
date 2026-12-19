@@ -1,59 +1,29 @@
 ---
 title: "Worklog Tuần 2"
-date: 2024-01-01
-weight: 1
+date: 2026-10-16
+weight: 2
 chapter: false
 pre: " <b> 1.2. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 
 ### Mục tiêu tuần 2:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+* Hiểu rõ cơ chế phân quyền trên AWS thông qua IAM Users, Groups, Roles và Policies.
+* Áp dụng nguyên tắc đặc quyền tối thiểu (Least Privilege) thay vì thao tác trực tiếp bằng tài khoản Root.
+* Tiếp tục học AWS Cloud Practitioner Essentials về hạ tầng toàn cầu và mạng cơ bản.
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
 
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| 2 | - Học lý thuyết bài Access Management with AWS IAM:<br>&emsp;+ Phân biệt Root User, IAM User, IAM Group và IAM Role.<br>&emsp;+ Đọc cấu trúc một JSON IAM Policy (Effect, Action, Resource, Condition). | 12/10/2026 | 12/10/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 3 | - Thực hành tạo IAM Group và IAM User:<br>&emsp;+ Tạo nhóm quản trị và người dùng thao tác hằng ngày, gắn AWS Managed Policy phù hợp.<br>&emsp;+ Thiết lập Password Policy và bật MFA cho IAM User. | 13/10/2026 | 13/10/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 4 | - Thực hành viết Customer Managed Policy theo nguyên tắc Least Privilege:<br>&emsp;+ Giới hạn quyền chỉ đọc/ghi trong một dịch vụ và một tài nguyên cụ thể.<br>&emsp;+ Kiểm thử quyền bằng IAM Policy Simulator để thấy rõ trường hợp Allow và Explicit Deny. | 14/10/2026 | 14/10/2026 | <https://docs.aws.amazon.com/IAM/latest/UserGuide/> |
+| 5 | - Học cách đăng nhập theo Account Alias, tạo IAM Role cho dịch vụ AWS và tìm hiểu cơ chế cấp thông tin xác thực tạm thời qua AWS STS. | 15/10/2026 | 15/10/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 6 | - Học AWS Cloud Practitioner Essentials (Module 3–4):<br>&emsp;+ Regions, Availability Zones, Edge Locations.<br>&emsp;+ Tổng quan địa chỉ IP, VPC và kết nối mạng cơ bản trên AWS. | 16/10/2026 | 16/10/2026 | <https://skillbuilder.aws/learn> |
 
 ### Kết quả đạt được tuần 2:
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+* Hiểu cách đánh giá chính sách trong IAM (Explicit Deny luôn thắng Allow) và đọc viết được IAM Policy ở dạng JSON.
+* Chuyển hoàn toàn sang làm việc bằng IAM User có MFA thay cho tài khoản Root.
+* Nắm được khái niệm Region, Availability Zone và Edge Location trong hạ tầng toàn cầu của AWS.

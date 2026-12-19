@@ -1,59 +1,29 @@
 ---
 title: "Worklog Tuần 3"
-date: 2024-01-01
-weight: 1
+date: 2026-10-23
+weight: 3
 chapter: false
 pre: " <b> 1.3. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 
 ### Mục tiêu tuần 3:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+* Nắm vững kiến trúc mạng ảo trên AWS gồm VPC, CIDR, Public/Private Subnet, Route Table, Internet Gateway và NAT Gateway.
+* Phân biệt rõ vai trò và cơ chế hoạt động của Security Group (stateful) với Network ACL (stateless).
+* Tiếp tục học AWS Cloud Practitioner Essentials phần Storage và Databases.
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
 
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| 2 | - Học lý thuyết bài Networking Essentials with Amazon VPC:<br>&emsp;+ Cách chia dải địa chỉ IP bằng CIDR (ví dụ `/16` cho VPC và `/24` cho từng Subnet).<br>&emsp;+ Khái niệm Public Subnet và Private Subnet trên nhiều Availability Zone. | 19/10/2026 | 19/10/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 3 | - Thực hành tạo Custom VPC trên Console:<br>&emsp;+ Tạo 2 Public Subnet và 2 Private Subnet trải đều 2 Availability Zone.<br>&emsp;+ Tạo và gắn Internet Gateway (IGW) vào VPC. | 20/10/2026 | 20/10/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 4 | - Cấu hình định tuyến và kết nối ra Internet:<br>&emsp;+ Tạo Public Route Table trỏ `0.0.0.0/0` qua Internet Gateway và gắn cho Public Subnet.<br>&emsp;+ Tìm hiểu NAT Gateway cho Private Subnet và lưu ý chi phí tính theo giờ khi triển khai. | 21/10/2026 | 21/10/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 5 | - Thực hành bảo mật lớp mạng:<br>&emsp;+ Cấu hình Security Group (Inbound/Outbound, tham chiếu chéo theo Security Group ID).<br>&emsp;+ So sánh với Network ACL và kiểm tra lưu lượng ra vào; dọn dẹp tài nguyên NAT/EIP sau bài lab để tránh phát sinh phí. | 22/10/2026 | 22/10/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 6 | - Học AWS Cloud Practitioner Essentials (Module 5):<br>&emsp;+ Các nhóm lưu trữ (EBS, EFS, S3) và tổng quan cơ sở dữ liệu (RDS, DynamoDB, Redshift). | 23/10/2026 | 23/10/2026 | <https://skillbuilder.aws/learn> |
 
 ### Kết quả đạt được tuần 3:
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+* Tự tay dựng được một Custom VPC chuẩn gồm Public/Private Subnet trên 2 Availability Zone, Route Table và Internet Gateway.
+* Hiểu rõ sự khác biệt giữa Security Group và Network ACL, biết cách mở đúng cổng cần thiết thay vì mở `0.0.0.0/0` bừa bãi.
+* Nhận thức được các tài nguyên mạng có tính phí theo giờ (NAT Gateway, Elastic IP không gắn) để chủ động dọn sau mỗi bài lab.

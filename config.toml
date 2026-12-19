@@ -1,6 +1,6 @@
 baseURL = "https://quocdata0602.github.io/fcj-aqi-report/"
 relativeURLs = false
-canonifyURLs = false
+canonifyURLs = true
 defaultContentLanguage = "en"
 
 # Change the default theme to be use when building the site with Hugo

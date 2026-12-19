@@ -1,31 +1,19 @@
 ---
 title: "Workshop"
-date: 2024-01-01
+date: 2026-12-16
 weight: 5
 chapter: false
 pre: " <b> 5. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy verbatim** for your report, including this warning.
-{{% /notice %}}
 
-# Secure Hybrid Access to S3 using VPC Endpoints
+This workshop provides a complete, step-by-step guide to building and operating the **Serverless Urban Air Quality (AQI) & Weather Data Lakehouse** in **Asia Pacific (Sydney) — ap-southeast-2** across five major cities in Vietnam (Hanoi, Ho Chi Minh City, Da Nang, Hai Phong, and Can Tho).
 
-#### Overview
+### Workshop Contents
 
-**AWS PrivateLink** provides private connectivity to AWS services from VPCs and your on-premises networks, without exposing your traffic to the Public Internet.
-
-In this lab, you will learn how to create, configure, and test VPC endpoints that enable your workloads to reach AWS services without traversing the Public Internet.
-
-You will create two types of endpoints to access Amazon S3: a Gateway VPC endpoint, and an Interface VPC endpoint. These two types of VPC endpoints offer different benefits depending on if you are accessing Amazon S3 from the cloud or your on-premises location
-+ **Gateway** - Create a gateway endpoint to send traffic to Amazon S3 or DynamoDB using private IP addresses.You route traffic from your VPC to the gateway endpoint using route tables.
-+ **Interface** - Create an interface endpoint to send traffic to endpoint services that use a Network Load Balancer to distribute traffic. Traffic destined for the endpoint service is resolved using DNS.
-
-#### Content
-
-1. [Workshop overview](5.1-Workshop-overview)
-2. [Prerequiste](5.2-Prerequiste/)
-3. [Access S3 from VPC](5.3-S3-vpc/)
-4. [Access S3 from On-premises](5.4-S3-onprem/)
-5. [VPC Endpoint Policies (Bonus)](5.5-Policy/)
-6. [Clean up](5.6-Cleanup/)
+1. [Preparation](5.1-preparation/) — AWS account setup, IAM users/roles, and project prerequisites.
+2. [Data Ingestion & Historical Batch](5.2-ingestion/) — Historical OpenAQ/Open-Meteo upload, hourly EventBridge + Ingestion Lambda, SQS/DLQ, and console verification.
+3. [Data Processing and Quality Validation](5.3-etl-data-quality/) — Worker Lambda validation, SNS alerts, Snappy Parquet output to S3 Silver, and daily urban-aqi-gold aggregation.
+4. [Public API, Web Dashboard & QuickSight Setup](5.4-api-web/) — DynamoDB aqi_city, Query Lambda, REST API Gateway, CloudFront OAC static web app, and QuickSight multi-account setup.
+5. [Gold Star Schema, QuickSight BI & CloudWatch](5.5-analytics-ops/) — Amazon Athena Partition Projection, physical Gold Star Schema (5 Dim + 3 Fact), 2-sheet QuickSight BI Dashboard, and CloudWatch monitoring.
+6. [Testing, Cost Estimation & Demo](5.6-testing-cost-demo/) — End-to-end validation, Sydney cost estimation (calculator.aws), live web link, and demo video.
+7. [Clean up](5.7-cleanup/) — Safe post-evaluation teardown order (including QuickSight unsubscribe).
