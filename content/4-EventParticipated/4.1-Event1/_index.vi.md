@@ -49,3 +49,5 @@ pre: " <b> 4.1. </b> "
 ### Một số hình ảnh tại sự kiện
 
 ![Event 1 - AWS Cloud & AI Day Hanoi Watch Party HCMC](/images/4-EventParticipated/4.1-Event1/event1.jpg)
+
+![Event 1 - Ảnh kỷ niệm cùng các bạn thực tập sinh tại sự kiện](/images/4-EventParticipated/4.1-Event1/event1-2.jpg)

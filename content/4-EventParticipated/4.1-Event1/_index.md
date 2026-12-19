@@ -49,3 +49,5 @@ This is a major annual AWS event and it was my first time attending, so it broad
 ### Event Photos
 
 ![Event 1 - AWS Cloud & AI Day Hanoi Watch Party HCMC](/images/4-EventParticipated/4.1-Event1/event1.jpg)
+
+![Event 1 - Group photo with fellow interns at the event](/images/4-EventParticipated/4.1-Event1/event1-2.jpg)
